@@ -172,7 +172,7 @@ page it came from. Off-site equivalents are listed in
 | Script | What it does |
 |---|---|
 | `submit-indexnow.sh` | Pushes sitemap URLs to IndexNow (Bing, and therefore ChatGPT search). Run after every content deploy. Accepts specific paths: `./scripts/submit-indexnow.sh /curtains` |
-| `verify-deploy.sh` | Post-deploy smoke test: page status codes, GA4 tag on every page, root files resolve, pricing consistency, legacy redirects |
+| `verify-deploy.sh` | Post-deploy smoke test: page status codes, GA4 tag on every page, root files resolve, old curtains/blinds URLs 301 to janfurnishings.com |
 
 ---
 
