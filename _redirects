@@ -1,42 +1,52 @@
-/curtains       /curtains.html      200
-/blinds         /blinds.html        200
-/motorized      /motorized.html     200
-/faq            /faq.html           200
-/products       /products.html      200
-/about          /about.html         200
-/packages       /packages.html      200
-/estimate       /estimate.html      200
-/book           /book.html          200
-/help           /help.html          200
-/kevlar         /kevlar.html        200
+# ── Curtains & blinds have moved to janfurnishings.com ───
+# "301!" forces the redirect even though the old .html file still exists here.
+# Jan Interiors (/interiors/*), /privacy-policy, /terms-of-use and /assets/*
+# stay on this domain: do NOT add a catch-all "/*" rule to this file.
+/                              https://janfurnishings.com/                  301!
+/index.html                    https://janfurnishings.com/                  301!
+/curtains                      https://janfurnishings.com/                  301!
+/curtains.html                 https://janfurnishings.com/                  301!
+/blinds                        https://janfurnishings.com/blackout-blinds   301!
+/blinds.html                   https://janfurnishings.com/blackout-blinds   301!
+/motorized                     https://janfurnishings.com/                  301!
+/motorized.html                https://janfurnishings.com/                  301!
+/products                      https://janfurnishings.com/                  301!
+/products.html                 https://janfurnishings.com/                  301!
+/packages                      https://janfurnishings.com/                  301!
+/packages.html                 https://janfurnishings.com/                  301!
+/estimate                      https://janfurnishings.com/                  301!
+/estimate.html                 https://janfurnishings.com/                  301!
+/faq                           https://janfurnishings.com/                  301!
+/faq.html                      https://janfurnishings.com/                  301!
+/about                         https://janfurnishings.com/                  301!
+/about.html                    https://janfurnishings.com/                  301!
+/kevlar                        https://janfurnishings.com/                  301!
+/kevlar.html                   https://janfurnishings.com/                  301!
+/book                          https://janfurnishings.com/contact           301!
+/book.html                     https://janfurnishings.com/contact           301!
+/help                          https://janfurnishings.com/contact           301!
+/help.html                     https://janfurnishings.com/contact           301!
 
-# ── Retired duplicate pages → current equivalents ────────
-# These .html files were removed during the Aug 2026 cleanup. They were older
-# duplicates of the pages above; the redirects keep any indexed URL alive.
-/home.html                     /                301!
-/home                          /                301!
-/about-us.html                 /about           301!
-/about-us                      /about           301!
-/our-products.html             /products        301!
-/our-products                  /products        301!
-/get-estimate.html             /estimate        301!
-/get-estimate                  /estimate        301!
-/book-a-free-visit.html        /book            301!
-/book-a-free-visit             /book            301!
+# ── Retired duplicate pages (removed Aug 2026) ───────────
+/home                          https://janfurnishings.com/                  301!
+/home.html                     https://janfurnishings.com/                  301!
+/about-us                      https://janfurnishings.com/                  301!
+/about-us.html                 https://janfurnishings.com/                  301!
+/our-products                  https://janfurnishings.com/                  301!
+/our-products.html             https://janfurnishings.com/                  301!
+/get-estimate                  https://janfurnishings.com/                  301!
+/get-estimate.html             https://janfurnishings.com/                  301!
+/book-a-free-visit             https://janfurnishings.com/contact           301!
+/book-a-free-visit.html        https://janfurnishings.com/contact           301!
 
-# ── Legacy Shopify structure → current pages ─────────────
-# Ordered after the explicit /products rule above so /products itself stays 200.
-/collections/curtains          /curtains        301!
-/collections/blinds            /blinds          301!
-/collections/motorized         /motorized       301!
-/collections/all               /products        301!
-/collections/*                 /products        301!
-/products/*                    /products        301!
-/pages/about                   /about           301!
-/pages/contact                 /book            301!
-/pages/faq                     /faq             301!
-/pages/*                       /                301!
-/cart                          /                301!
-/account                       /                301!
-/blogs/*                       /                301!
-/apps/*                        /                301!
+# ── Legacy Shopify structure ─────────────────────────────
+# First match wins, so specific paths come before their wildcards.
+/collections/blinds            https://janfurnishings.com/blackout-blinds   301!
+/collections/*                 https://janfurnishings.com/                  301!
+/products/*                    https://janfurnishings.com/                  301!
+/pages/contact                 https://janfurnishings.com/contact           301!
+/pages/*                       https://janfurnishings.com/                  301!
+/cart                          https://janfurnishings.com/                  301!
+/account                       https://janfurnishings.com/                  301!
+/blogs/*                       https://janfurnishings.com/                  301!
+/apps/*                        https://janfurnishings.com/                  301!
